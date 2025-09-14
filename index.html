@@ -1,0 +1,1103 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ذا Toraldo - قائمة الطعام</title>
+    <!-- Use Google Fonts for elegant typography -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Inter:wght@300;400;700&display=swap" rel="stylesheet">
+    <!-- Font Awesome CDN for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" xintegrity="sha512-SnH5WK+bZxgPHs44uWIX+LLJAJ99lKxI/u0aQ9Q5lK5p5w5A5A5A5A5A5A5A5A5A5A5A5A5A5A5A5A5A5A5A5A5A5A5A5A5A5A==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        :root {
+            --color-green: #007C3D;
+            --color-white: #F9F9F9;
+            --color-red: #B52F2F;
+            --color-dark: #2A2A2A;
+            --color-light-gray: #E0E0E0;
+        }
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: var(--color-light-gray);
+            color: var(--color-dark);
+            scroll-behavior: smooth;
+        }
+        .amiri-font {
+            font-family: 'Amiri', serif;
+        }
+        .menu-card {
+            background-color: var(--color-white);
+            border-radius: 1rem;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+            padding: 2rem;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        .menu-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 15px rgba(0, 0, 0, 0.2);
+        }
+        .menu-item-content {
+            border-bottom: 1px solid rgba(0, 0, 0, 0.1);
+            padding-bottom: 1.5rem;
+            margin-bottom: 1.5rem;
+        }
+        .menu-item-content:last-child {
+            border-bottom: none;
+            padding-bottom: 0;
+            margin-bottom: 0;
+        }
+        .section-title::after {
+            content: '';
+            display: block;
+            width: 70px;
+            height: 3px;
+            background-color: var(--color-red);
+            margin: 0 auto;
+            margin-top: 0.75rem;
+            border-radius: 2px;
+        }
+        .price {
+            color: var(--color-red);
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body class="bg-[var(--color-light-gray)] text-[var(--color-dark)]">
+
+    <!-- Main Content Container -->
+    <main class="max-w-6xl mx-auto px-6 py-20">
+
+        <!-- Logo and Title Section -->
+        <header class="text-center mb-20">
+            <div class="mb-6">
+                <img src="https://vectorseek.com/wp-content/uploads/2023/09/Caffe-Toraldo-Logo-Vector.svg-.png" alt="Caffe Toraldo Logo" class="mx-auto w-80 h-auto">
+            </div>
+            <h1 class="text-7xl md:text-8xl amiri-font font-bold text-[var(--color-dark)] drop-shadow-lg">it was the reason for a miracle</h1>
+            <p class="text-2xl text-[var(--color-red)] mt-6 font-medium">Fine Italian Coffee & Pastries</p>
+        </header>
+
+        <!-- Coffee Menu Section -->
+        <section id="coffee-section" class="mb-16">
+            <h2 class="text-5xl amiri-font font-bold text-center mb-16 section-title text-[var(--color-dark)]">القهوة</h2>
+            <div class="menu-card grid grid-cols-1 md:grid-cols-2 gap-x-12 gap-y-10">
+                <!-- Existing Coffee Items -->
+                <div class="menu-item-content flex items-center space-x-6">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTt86DsU1Q3xw88uFHJBX_QMC8I3y-B6g4TyQ&s" class="w-24 h-24 rounded-full object-cover shadow-md" alt="قهوة">
+                    <div class="flex-grow">
+                        <div class="flex justify-between items-center mb-1">
+                            <h3 class="text-2xl amiri-font font-bold text-[var(--color-dark)]">قهوة</h3>
+                            <span class="text-xl font-bold price">3.00 LYD</span>
+                        </div>
+                        <p class="text-base text-gray-600">قهوة اسبريسو نقية، غنية ومركزة.</p>
+                    </div>
+                </div>
+                <div class="menu-item-content flex items-center space-x-6">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQLaok4FJVapcX8vj8RD5fFT_tge3BwFleeeQ&s" class="w-24 h-24 rounded-full object-cover shadow-md" alt="قهوة دبل">
+                    <div class="flex-grow">
+                        <div class="flex justify-between items-center mb-1">
+                            <h3 class="text-2xl amiri-font font-bold text-[var(--color-dark)]">قهوة دبل</h3>
+                            <span class="text-xl font-bold price">5.00 LYD</span>
+                        </div>
+                        <p class="text-base text-gray-600">ضعف كمية الاسبريسو، نكهة أقوى.</p>
+                    </div>
+                </div>
+                <!-- New Coffee Items -->
+                <div class="menu-item-content flex items-center space-x-6">
+                    <img src="https://placehold.co/120x120/A36B46/FFFFFF.png?text=Arabic+Double" class="w-24 h-24 rounded-full object-cover shadow-md" alt="قهوة عربية دبل">
+                    <div class="flex-grow">
+                        <div class="flex justify-between items-center mb-1">
+                            <h3 class="text-2xl amiri-font font-bold text-[var(--color-dark)]">قهوة عربية دبل</h3>
+                            <span class="text-xl font-bold price">?.?? LYD</span>
+                        </div>
+                        <p class="text-base text-gray-600">قهوة عربية تقليدية بمقدار مضاعف.</p>
+                    </div>
+                </div>
+                <div class="menu-item-content flex items-center space-x-6">
+                    <img src="https://placehold.co/120x120/A36B46/FFFFFF.png?text=Arabic" class="w-24 h-24 rounded-full object-cover shadow-md" alt="قهوة عربية">
+                    <div class="flex-grow">
+                        <div class="flex justify-between items-center mb-1">
+                            <h3 class="text-2xl amiri-font font-bold text-[var(--color-dark)]">قهوة عربية</h3>
+                            <span class="text-xl font-bold price">4.00 LYD</span>
+                        </div>
+                        <p class="text-base text-gray-600">قهوة عربية تقليدية مع لمسة عصرية.</p>
+                    </div>
+                </div>
+                <div class="menu-item-content flex items-center space-x-6">
+                    <img src="https://img-global.cpcdn.com/recipes/5c6f9104142f4f70/200x200cq80/%D8%A7%D9%84%D8%B5%D9%88%D8%B1%D8%A9-%D8%A7%D9%84%D8%B1%D8%A6%D9%8A%D8%B3%D9%8A%D8%A9-%D9%84%D9%88%D8%B5%D9%81%D8%A9cappuccino-%D9%83%D8%A7%D8%A8%D9%88%D8%AA%D8%B4%D9%8A%D9%86%D9%88.jpg" class="w-24 h-24 rounded-full object-cover shadow-md" alt="كباتشينو طلياني">
+                    <div class="flex-grow">
+                        <div class="flex justify-between items-center mb-1">
+                            <h3 class="text-2xl amiri-font font-bold text-[var(--color-dark)]">كباتشينو طلياني</h3>
+                            <span class="text-xl font-bold price">5.00 LYD</span>
+                        </div>
+                        <p class="text-base text-gray-600">مزيج مثالي من الاسبريسو والحليب المبخر ورغوة غنية.</p>
+                    </div>
+                </div>
+                <div class="menu-item-content flex items-center space-x-6">
+                    <img src="https://kaif.co/cdn/shop/collections/47cc8beb981b3846877ac18e6eea9036_1_cd22fdb8-b246-4f88-91c7-313c4fa5439f_582x600.jpg?v=1712046151" class="w-24 h-24 rounded-full object-cover shadow-md" alt="شاهي">
+                    <div class="flex-grow">
+                        <div class="flex justify-between items-center mb-1">
+                            <h3 class="text-2xl amiri-font font-bold text-[var(--color-dark)]">شاهي</h3>
+                            <span class="text-xl font-bold price">3.00 LYD</span>
+                        </div>
+                        <p class="text-base text-gray-600">شاي ساخن منعش لتجربة مريحة.</p>
+                    </div>
+                </div>
+                <div class="menu-item-content flex items-center space-x-6">
+                    <img src="https://kitchen.sayidaty.net/uploads/small/d3/d353a7a8d27e089eea07cf5d9b798b26_w750_h500.jpg class="w-24 h-24 rounded-full object-cover shadow-md" alt="شاهي مغربي">
+                    <div class="flex-grow">
+                        <div class="flex justify-between items-center mb-1">
+                            <h3 class="text-2xl amiri-font font-bold text-[var(--color-dark)]">شاهي مغربي</h3>
+                            <span class="text-xl font-bold price">?.?? LYD</span>
+                        </div>
+                        <p class="text-base text-gray-600">شاي بالنعناع المغربي التقليدي.</p>
+                    </div>
+                </div>
+                <div class="menu-item-content flex items-center space-x-6">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTxLiytY74gHDHj0g9b5oSLzfsWt_dHTUhvVg&s" class="w-24 h-24 rounded-full object-cover shadow-md" alt="سبيسيال">
+                    <div class="flex-grow">
+                        <div class="flex justify-between items-center mb-1">
+                            <h3 class="text-2xl amiri-font font-bold text-[var(--color-dark)]">سبيسيال</h3>
+                            <span class="text-xl font-bold price">?.?? LYD</span>
+                        </div>
+                        <p class="text-base text-gray-600">مزيج القهوة الخاص بنا.</p>
+                    </div>
+                </div>
+                <div class="menu-item-content flex items-center space-x-6">
+                    <img src="https://www.nescafe.com/mena/sites/default/files/2023-04/RecipeHero_AlmondCappuccino_1066x1066_0.jpg" class="w-24 h-24 rounded-full object-cover shadow-md" alt="نسكافية دبل">
+                    <div class="flex-grow">
+                        <div class="flex justify-between items-center mb-1">
+                            <h3 class="text-2xl amiri-font font-bold text-[var(--color-dark)]">نسكافية دبل</h3>
+                            <span class="text-xl font-bold price">?.?? LYD</span>
+                        </div>
+                        <p class="text-base text-gray-600">نسكافيه بكمية مضاعفة.</p>
+                    </div>
+                </div>
+                <div class="menu-item-content flex items-center space-x-6">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQHTKdDuig_EDsyKg1EyBA1WGKqq0ZX_xiBCw&s" class="w-24 h-24 rounded-full object-cover shadow-md" alt="نسكافيه">
+                    <div class="flex-grow">
+                        <div class="flex justify-between items-center mb-1">
+                            <h3 class="text-2xl amiri-font font-bold text-[var(--color-dark)]">نسكافية</h3>
+                            <span class="text-xl font-bold price">4.00 LYD</span>
+                        </div>
+                        <p class="text-base text-gray-600">قهوة سريعة التحضير ناعمة ومُرضية.</p>
+                    </div>
+                </div>
+                <div class="menu-item-content flex items-center space-x-6">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRGf0agqQURMIss5cIyvll3-BrdYO5hQgn1QA&s" class="w-24 h-24 rounded-full object-cover shadow-md" alt="سحلب">
+                    <div class="flex-grow">
+                        <div class="flex justify-between items-center mb-1">
+                            <h3 class="text-2xl amiri-font font-bold text-[var(--color-dark)]">سحلب</h3>
+                            <span class="text-xl font-bold price">5.00 LYD</span>
+                        </div>
+                        <p class="text-base text-gray-600">مشروب ساخن كريمي ودافئ بنكهة الفانيليا والقرفة.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Sandwiches Section -->
+        <section id="sandwiches-section" class="mb-16">
+            <h2 class="text-5xl amiri-font font-bold text-center mb-16 section-title text-[var(--color-dark)]">الساندويشات</h2>
+            <div class="menu-card grid grid-cols-1 md:grid-cols-2 gap-x-12 gap-y-10">
+                <!-- New Sandwich Items -->
+                <div class="menu-item-content flex items-center space-x-6">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTXOVkD5XIXnxlnm0MQQpQqIPEn_sd17jYmAQ&s" class="w-24 h-24 rounded-full object-cover shadow-md" alt="سندوتش طن">
+                    <div class="flex-grow">
+                        <div class="flex justify-between items-center mb-1">
+                            <h3 class="text-2xl amiri-font font-bold text-[var(--color-dark)]">سندوتش طن</h3>
+                            <span class="text-xl font-bold price">8.00 LYD</span>
+                        </div>
+                        <p class="text-base text-gray-600">تونة مع الخضروات الطازجة في خبز فرنسي.</p>
+                    </div>
+                </div>
+                <div class="menu-item-content flex items-center space-x-6">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRy4OTbi85_KaNFhC-dsRBNjZH0JAaigJxthQ&s" class="w-24 h-24 rounded-full object-cover shadow-md" alt="طن جبنا">
+                    <div class="flex-grow">
+                        <div class="flex justify-between items-center mb-1">
+                            <h3 class="text-2xl amiri-font font-bold text-[var(--color-dark)]">سندوتش طن جبنا   </h3>
+                            <span class="text-xl font-bold price">?.?? LYD</span>
+                        </div>
+                        <p class="text-base text-gray-600">سندويش تونة مع الجبنة.</p>
+                    </div>
+                </div>
+                <div class="menu-item-content flex items-center space-x-6">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRaFEoUBjclf3N3EtJuSm2ZAzecNdOphsWAEA&s" class="w-24 h-24 rounded-full object-cover shadow-md" alt="دحي">
+                    <div class="flex-grow">
+                        <div class="flex justify-between items-center mb-1">
+                            <h3 class="text-2xl amiri-font font-bold text-[var(--color-dark)]"> سندوتش دحي</h3>
+                            <span class="text-xl font-bold price">?.?? LYD</span>
+                        </div>
+                        <p class="text-base text-gray-600">سندويش بيض.</p>
+                    </div>
+                </div>
+                <div class="menu-item-content flex items-center space-x-6">
+                    <img src="https://i.ytimg.com/vi/wCmI07SvT9M/hq720.jpg?sqp=-oaymwEhCK4FEIIDSFryq4qpAxMIARUAAAAAGAElAADIQj0AgKJD&rs=AOn4CLA7owKLCPd26st0jKiMSk_eo8sYDQ" class="w-24 h-24 rounded-full object-cover shadow-md" alt="كامل">
+                    <div class="flex-grow">
+                        <div class="flex justify-between items-center mb-1">
+                            <h3 class="text-2xl amiri-font font-bold text-[var(--color-dark)]"> سندوتش كامل</h3>
+                            <span class="text-xl font-bold price">?.?? LYD</span>
+                        </div>
+                        <p class="text-base text-gray-600">سندويش جبنة وسلامي.</p>
+                    </div>
+                </div>
+                <div class="menu-item-content flex items-center space-x-6">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR6gkZ_t2Fc4Q4AwZ5BhxZsVFWdqwqQWdushg&s" class="w-24 h-24 rounded-full object-cover shadow-md" alt="طن و جبنة و سلامي">
+                    <div class="flex-grow">
+                        <div class="flex justify-between items-center mb-1">
+                            <h3 class="text-2xl amiri-font font-bold text-[var(--color-dark)]"> سندوتش طن و جبنة و سلامي</h3>
+                            <span class="text-xl font-bold price">?.?? LYD</span>
+                        </div>
+                        <p class="text-base text-gray-600">مزيج من التونة، الجبنة، والسلامي.</p>
+                    </div>
+                </div>
+                <div class="menu-item-content flex items-center space-x-6">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTuqmD0DSHWr0hiAmszKMRoMwLWoW7106y5hg&s" class="w-24 h-24 rounded-full object-cover shadow-md" alt="دحي و جبنة">
+                    <div class="flex-grow">
+                        <div class="flex justify-between items-center mb-1">
+                            <h3 class="text-2xl amiri-font font-bold text-[var(--color-dark)]"> سندوتش دحي و جبنة</h3>
+                            <span class="text-xl font-bold price">?.?? LYD</span>
+                        </div>
+                        <p class="text-base text-gray-600">سندويش بيض مع الجبنة.</p>
+                    </div>
+                </div>
+                <div class="menu-item-content flex items-center space-x-6">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSNSXV-AH5ewmp1cwG3LDB-U6iSEg6JpYCr3g&s" class="w-24 h-24 rounded-full object-cover shadow-md" alt="مفروم">
+                    <div class="flex-grow">
+                        <div class="flex justify-between items-center mb-1">
+                            <h3 class="text-2xl amiri-font font-bold text-[var(--color-dark)]"> سندوتش مفروم</h3>
+                            <span class="text-xl font-bold price">?.?? LYD</span>
+                        </div>
+                        <p class="text-base text-gray-600">سندويش لحم مفروم.</p>
+                    </div>
+                </div>
+                <div class="menu-item-content flex items-center space-x-6">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTmoJUM3Y-cvvqUrTSUsql3uXp5ZAHBjZKhMA&s" class="w-24 h-24 rounded-full object-cover shadow-md" alt="قلاية دجاج">
+                    <div class="flex-grow">
+                        <div class="flex justify-between items-center mb-1">
+                            <h3 class="text-2xl amiri-font font-bold text-[var(--color-dark)]"> سندوتش قلاية دجاج</h3>
+                            <span class="text-xl font-bold price">11.00 LYD</span>
+                        </div>
+                        <p class="text-base text-gray-600">قطع دجاج مقرمشة مع صوص خاص.</p>
+                    </div>
+                </div>
+                <div class="menu-item-content flex items-center space-x-6">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSx35P_SnLWeZBS2mvc_1i4rmXLg2jA6FndFg&s" class="w-24 h-24 rounded-full object-cover shadow-md" alt="توست">
+                    <div class="flex-grow">
+                        <div class="flex justify-between items-center mb-1">
+                            <h3 class="text-2xl amiri-font font-bold text-[var(--color-dark)]">توست</h3>
+                            <span class="text-xl font-bold price">5.00 LYD</span>
+                        </div>
+                        <p class="text-base text-gray-600">توست محمص مع لمسة زبدة.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Pastries & Desserts Section -->
+        <section id="desserts-section" class="mb-16">
+            <h2 class="text-5xl amiri-font font-bold text-center mb-16 section-title text-[var(--color-dark)]">الحلويات والبريشوش</h2>
+            <div class="menu-card grid grid-cols-1 md:grid-cols-2 gap-x-12 gap-y-10">
+                <!-- Existing Pastries Items -->
+                <div class="menu-item-content flex items-center space-x-6">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRuumJCdZB_tdkCXE-vMC-p9Dm2wk98YM5W5w&s" class="w-24 h-24 rounded-full object-cover shadow-md" alt="بريشوش نوتيلا">
+                    <div class="flex-grow">
+                        <div class="flex justify-between items-center mb-1">
+                            <h3 class="text-2xl amiri-font font-bold text-[var(--color-dark)]">بريشوش نوتيلا</h3>
+                            <span class="text-xl font-bold price">6.00 LYD</span>
+                        </div>
+                        <p class="text-base text-gray-600">كرواسون طري محشو بشوكولاتة نوتيلا الغنية.</p>
+                    </div>
+                </div>
+                <!-- New Brioche Items -->
+                <div class="menu-item-content flex items-center space-x-6">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTRH6D94o9mCFK_AdRT0wd9oHdtpvATuT1aCw&s" class="w-24 h-24 rounded-full object-cover shadow-md" alt="بريشوش شكلاطة عسل">
+                    <div class="flex-grow">
+                        <div class="flex justify-between items-center mb-1">
+                            <h3 class="text-2xl amiri-font font-bold text-[var(--color-dark)]">بريشوش شكلاطة عسل</h3>
+                            <span class="text-xl font-bold price">?.?? LYD</span>
+                        </div>
+                        <p class="text-base text-gray-600">بريشوش محشو بالشوكولاتة والعسل.</p>
+                    </div>
+                </div>
+                <div class="menu-item-content flex items-center space-x-6">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTPZ6kYFtKXeoDp4Qs5BUmWHOnmOEhuny215A&s" class="w-24 h-24 rounded-full object-cover shadow-md" alt="بريشوش كامل">
+                    <div class="flex-grow">
+                        <div class="flex justify-between items-center mb-1">
+                            <h3 class="text-2xl amiri-font font-bold text-[var(--color-dark)]">بريشوش كامل</h3>
+                            <span class="text-xl font-bold price">?.?? LYD</span>
+                        </div>
+                        <p class="text-base text-gray-600">بريشوش محشو بمزيج خاص.</p>
+                    </div>
+                </div>
+                <div class="menu-item-content flex items-center space-x-6">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSPLmhjh-TCtkzxzIYa2EJD5vgMKuHVvPFERA&s" class="w-24 h-24 rounded-full object-cover shadow-md" alt="بريشوش جبن و زعتر">
+                    <div class="flex-grow">
+                        <div class="flex justify-between items-center mb-1">
+                            <h3 class="text-2xl amiri-font font-bold text-[var(--color-dark)]">بريشوش جبن و زعتر</h3>
+                            <span class="text-xl font-bold price">?.?? LYD</span>
+                        </div>
+                        <p class="text-base text-gray-600">بريشوش savory بالجبنة والزعتر.</p>
+                    </div>
+                </div>
+                <div class="menu-item-content flex items-center space-x-6">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcREUz7e8NXVXux5O6BemH_yCLKHz-Bh5v43Dw&s" class="w-24 h-24 rounded-full object-cover shadow-md" alt="بريشوش عادي">
+                    <div class="flex-grow">
+                        <div class="flex justify-between items-center mb-1">
+                            <h3 class="text-2xl amiri-font font-bold text-[var(--color-dark)]">بريشوش عادي</h3>
+                            <span class="text-xl font-bold price">?.?? LYD</span>
+                        </div>
+                        <p class="text-base text-gray-600">بريشوش طازج وبسيط.</p>
+                    </div>
+                </div>
+                <div class="menu-item-content flex items-center space-x-6">
+                    <img src="https://img.freepik.com/free-photo/delicious-breakfast-with-fresh-croissants-coffee-served-with-butter_1150-37809.jpg?semt=ais_hybrid&w=740&q=80" class="w-24 h-24 rounded-full object-cover shadow-md" alt="بريشوش زبدة">
+                    <div class="flex-grow">
+                        <div class="flex justify-between items-center mb-1">
+                            <h3 class="text-2xl amiri-font font-bold text-[var(--color-dark)]">بريشوش زبدة</h3>
+                            <span class="text-xl font-bold price">?.?? LYD</span>
+                        </div>
+                        <p class="text-base text-gray-600">بريشوش بالزبدة الغنية.</p>
+                    </div>
+                </div>
+                <!-- New Dessert Items -->
+                <div class="menu-item-content flex items-center space-x-6">
+                    <img src="https://www.cairo24.com/Upload/libfiles/86/8/781.jpg" class="w-24 h-24 rounded-full object-cover shadow-md" alt="بسبوسة عادية">
+                    <div class="flex-grow">
+                        <div class="flex justify-between items-center mb-1">
+                            <h3 class="text-2xl amiri-font font-bold text-[var(--color-dark)]">بسبوسة عادية</h3>
+                            <span class="text-xl font-bold price">?.?? LYD</span>
+                        </div>
+                        <p class="text-base text-gray-600">بسبوسة تقليدية.</p>
+                    </div>
+                </div>
+                <div class="menu-item-content flex items-center space-x-6">
+                    <img src="https://i.ytimg.com/vi/XdEw84_iJBE/maxresdefault.jpg" class="w-24 h-24 rounded-full object-cover shadow-md" alt="بسبوسة جلكسي">
+                    <div class="flex-grow">
+                        <div class="flex justify-between items-center mb-1">
+                            <h3 class="text-2xl amiri-font font-bold text-[var(--color-dark)]">بسبوسة جلكسي</h3>
+                            <span class="text-xl font-bold price">?.?? LYD</span>
+                        </div>
+                        <p class="text-base text-gray-600">بسبوسة مغطاة بشوكولاتة جلكسي.</p>
+                    </div>
+                </div>
+                <div class="menu-item-content flex items-center space-x-6">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS41TC05z9vt-0evambFKkwWtHfjBp--F7qQA&s" class="w-24 h-24 rounded-full object-cover shadow-md" alt="بسبوسة الغزال">
+                    <div class="flex-grow">
+                        <div class="flex justify-between items-center mb-1">
+                            <h3 class="text-2xl amiri-font font-bold text-[var(--color-dark)]">بسبوسة الغزال</h3>
+                            <span class="text-xl font-bold price">6.00 LYD</span>
+                        </div>
+                        <p class="text-base text-gray-600">بسبوسة تقليدية ومغذية.</p>
+                    </div>
+                </div>
+                <div class="menu-item-content flex items-center space-x-6">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTPjK32SufXBSgGoPUvrtSCuGdANMxAh4s_gA&s" class="w-24 h-24 rounded-full object-cover shadow-md" alt="كنافة">
+                    <div class="flex-grow">
+                        <div class="flex justify-between items-center mb-1">
+                            <h3 class="text-2xl amiri-font font-bold text-[var(--color-dark)]">كنافة</h3>
+                            <span class="text-xl font-bold price">7.00 LYD</span>
+                        </div>
+                        <p class="text-base text-gray-600">كنافة مقرمشة بالجبنة مع شربات الفستق.</p>
+                    </div>
+                </div>
+                <div class="menu-item-content flex items-center space-x-6">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS8mawqkw6N7sDQcpITMG17Or50oDH8l0Eg4w&s" class="w-24 h-24 rounded-full object-cover shadow-md" alt="مالفي">
+                    <div class="flex-grow">
+                        <div class="flex justify-between items-center mb-1">
+                            <h3 class="text-2xl amiri-font font-bold text-[var(--color-dark)]">مالفي</h3>
+                            <span class="text-xl font-bold price">?.?? LYD</span>
+                        </div>
+                        <p class="text-base text-gray-600">طبقات من عجينة الفيلو بالكريمة.</p>
+                    </div>
+                </div>
+                <div class="menu-item-content flex items-center space-x-6">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQYePPJbAKJaByLih4Po9f7LIa779uB6HrvvQ&s" class="w-24 h-24 rounded-full object-cover shadow-md" alt="ايكلير">
+                    <div class="flex-grow">
+                        <div class="flex justify-between items-center mb-1">
+                            <h3 class="text-2xl amiri-font font-bold text-[var(--color-dark)]">ايكلير</h3>
+                            <span class="text-xl font-bold price">5.00 LYD</span>
+                        </div>
+                        <p class="text-base text-gray-600">حلويات ايكلير فرنسية محشوة بالكريمة.</p>
+                    </div>
+                </div>
+                <div class="menu-item-content flex items-center space-x-6">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSSihWV_8PWbB0G4OAQLDCv8cRyhD4AIdtvWA&s" class="w-24 h-24 rounded-full object-cover shadow-md" alt="حلي كاسات">
+                    <div class="flex-grow">
+                        <div class="flex justify-between items-center mb-1">
+                            <h3 class="text-2xl amiri-font font-bold text-[var(--color-dark)]">حلي كاسات</h3>
+                            <span class="text-xl font-bold price">?.?? LYD</span>
+                        </div>
+                        <p class="text-base text-gray-600">حلويات فردية في أكواب.</p>
+                    </div>
+                </div>
+                <div class="menu-item-content flex items-center space-x-6">
+                    <img src="https://i.ytimg.com/vi/bs2GOXnaxuo/maxresdefault.jpg" class="w-24 h-24 rounded-full object-cover shadow-md" alt="كوبكيك">
+                    <div class="flex-grow">
+                        <div class="flex justify-between items-center mb-1">
+                            <h3 class="text-2xl amiri-font font-bold text-[var(--color-dark)]">كوبكيك</h3>
+                            <span class="text-xl font-bold price">?.?? LYD</span>
+                        </div>
+                        <p class="text-base text-gray-600">كعكة صغيرة مع كريمة.</p>
+                    </div>
+                </div>
+                <div class="menu-item-content flex items-center space-x-6">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRIt7nGXmILvU8v99lNccw5gOBc4-IzMSYU-g&s" class="w-24 h-24 rounded-full object-cover shadow-md" alt="كيك هاوس">
+                    <div class="flex-grow">
+                        <div class="flex justify-between items-center mb-1">
+                            <h3 class="text-2xl amiri-font font-bold text-[var(--color-dark)]">كيك هاوس</h3>
+                            <span class="text-xl font-bold price">?.?? LYD</span>
+                        </div>
+                        <p class="text-base text-gray-600">كيكة منوعة منوعة.</p>
+                    </div>
+                </div>
+                <div class="menu-item-content flex items-center space-x-6">
+                    <img src="https://static.webteb.net/images/content/ramadanrecipe_recipe_1281_41451b1c1cb-d9f3-4a2c-b8a2-fa6f98e345c9.jpg" class="w-24 h-24 rounded-full object-cover shadow-md" alt="كوكبز">
+                    <div class="flex-grow">
+                        <div class="flex justify-between items-center mb-1">
+                            <h3 class="text-2xl amiri-font font-bold text-[var(--color-dark)]">كوكبز</h3>
+                            <span class="text-xl font-bold price">?.?? LYD</span>
+                        </div>
+                        <p class="text-base text-gray-600">كوكيز طازجة ومخبوزة.</p>
+                    </div>
+                </div>
+                <div class="menu-item-content flex items-center space-x-6">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSh46P4HNdxIZNCz-b5QEgN_bfO0ic1QWhRFg&s" class="w-24 h-24 rounded-full object-cover shadow-md" alt="كيكة كراميل">
+                    <div class="flex-grow">
+                        <div class="flex justify-between items-center mb-1">
+                            <h3 class="text-2xl amiri-font font-bold text-[var(--color-dark)]">كيكة كراميل</h3>
+                            <span class="text-xl font-bold price">?.?? LYD</span>
+                        </div>
+                        <p class="text-base text-gray-600">كيكة بنكهة الكراميل الغنية.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Crepe Section -->
+        <section id="crepe-section" class="mb-16">
+            <h2 class="text-5xl amiri-font font-bold text-center mb-16 section-title text-[var(--color-dark)]">الكريب</h2>
+            <div class="menu-card grid grid-cols-1 md:grid-cols-2 gap-x-12 gap-y-10">
+                <div class="menu-item-content flex items-center space-x-6">
+                    <img src="https://placehold.co/120x120/A36B46/FFFFFF.png?text=Nutella+Crepe" class="w-24 h-24 rounded-full object-cover shadow-md" alt="كريب نوتيلا">
+                    <div class="flex-grow">
+                        <div class="flex justify-between items-center mb-1">
+                            <h3 class="text-2xl amiri-font font-bold text-[var(--color-dark)]">كريب نوتيلا</h3>
+                            <span class="text-xl font-bold price">8.00 LYD</span>
+                        </div>
+                        <p class="text-base text-gray-600">كريب رقيق محشو بالنوتيلا مع الفواكه الطازجة.</p>
+                    </div>
+                </div>
+                <div class="menu-item-content flex items-center space-x-6">
+                    <img src="https://placehold.co/120x120/A36B46/FFFFFF.png?text=Oreo+Crepe" class="w-24 h-24 rounded-full object-cover shadow-md" alt="كريب اوريو">
+                    <div class="flex-grow">
+                        <div class="flex justify-between items-center mb-1">
+                            <h3 class="text-2xl amiri-font font-bold text-[var(--color-dark)]">كريب اوريو</h3>
+                            <span class="text-xl font-bold price">?.?? LYD</span>
+                        </div>
+                        <p class="text-base text-gray-600">كريب محشو بقطع بسكويت الأوريو.</p>
+                    </div>
+                </div>
+                <div class="menu-item-content flex items-center space-x-6">
+                    <img src="https://placehold.co/120x120/A36B46/FFFFFF.png?text=Full+Crepe" class="w-24 h-24 rounded-full object-cover shadow-md" alt="كريب كامل">
+                    <div class="flex-grow">
+                        <div class="flex justify-between items-center mb-1">
+                            <h3 class="text-2xl amiri-font font-bold text-[var(--color-dark)]">كريب كامل</h3>
+                            <span class="text-xl font-bold price">?.?? LYD</span>
+                        </div>
+                        <p class="text-base text-gray-600">كريب محشو بمزيج من النكهات.</p>
+                    </div>
+                </div>
+                <div class="menu-item-content flex items-center space-x-6">
+                    <img src="https://placehold.co/120x120/A36B46/FFFFFF.png?text=Lotus+Crepe" class="w-24 h-24 rounded-full object-cover shadow-md" alt="كريب لوتس">
+                    <div class="flex-grow">
+                        <div class="flex justify-between items-center mb-1">
+                            <h3 class="text-2xl amiri-font font-bold text-[var(--color-dark)]">كريب لوتس</h3>
+                            <span class="text-xl font-bold price">?.?? LYD</span>
+                        </div>
+                        <p class="text-base text-gray-600">كريب بصلصة بسكويت اللوتس.</p>
+                    </div>
+                </div>
+                <div class="menu-item-content flex items-center space-x-6">
+                    <img src="https://placehold.co/120x120/A36B46/FFFFFF.png?text=Pistachio+Crepe" class="w-24 h-24 rounded-full object-cover shadow-md" alt="كريب فستق">
+                    <div class="flex-grow">
+                        <div class="flex justify-between items-center mb-1">
+                            <h3 class="text-2xl amiri-font font-bold text-[var(--color-dark)]">كريب فستق</h3>
+                            <span class="text-xl font-bold price">?.?? LYD</span>
+                        </div>
+                        <p class="text-base text-gray-600">كريب بصلصة الفستق الغنية.</p>
+                    </div>
+                </div>
+                <div class="menu-item-content flex items-center space-x-6">
+                    <img src="https://placehold.co/120x120/A36B46/FFFFFF.png?text=Fruit+Crepe" class="w-24 h-24 rounded-full object-cover shadow-md" alt="كريب فواكه">
+                    <div class="flex-grow">
+                        <div class="flex justify-between items-center mb-1">
+                            <h3 class="text-2xl amiri-font font-bold text-[var(--color-dark)]">كريب فواكه</h3>
+                            <span class="text-xl font-bold price">?.?? LYD</span>
+                        </div>
+                        <p class="text-base text-gray-600">كريب مع مزيج من الفواكه الطازجة.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Milkshake Section -->
+        <section id="milkshake-section" class="mb-16">
+            <h2 class="text-5xl amiri-font font-bold text-center mb-16 section-title text-[var(--color-dark)]">ميلك شيك</h2>
+            <div class="menu-card grid grid-cols-1 md:grid-cols-2 gap-x-12 gap-y-10">
+                <div class="menu-item-content flex items-center space-x-6">
+                    <img src="https://placehold.co/120x120/A36B46/FFFFFF.png?text=Nutella+Shake" class="w-24 h-24 rounded-full object-cover shadow-md" alt="ميلك شيك نوتيلا">
+                    <div class="flex-grow">
+                        <div class="flex justify-between items-center mb-1">
+                            <h3 class="text-2xl amiri-font font-bold text-[var(--color-dark)]">ميلك شيك نوتيلا</h3>
+                            <span class="text-xl font-bold price">?.?? LYD</span>
+                        </div>
+                        <p class="text-base text-gray-600">ميلك شيك كريمي مع النوتيلا.</p>
+                    </div>
+                </div>
+                <div class="menu-item-content flex items-center space-x-6">
+                    <img src="https://placehold.co/120x120/A36B46/FFFFFF.png?text=Oreo+Shake" class="w-24 h-24 rounded-full object-cover shadow-md" alt="ميلك شيك اوريو">
+                    <div class="flex-grow">
+                        <div class="flex justify-between items-center mb-1">
+                            <h3 class="text-2xl amiri-font font-bold text-[var(--color-dark)]">ميلك شيك اوريو</h3>
+                            <span class="text-xl font-bold price">10.00 LYD</span>
+                        </div>
+                        <p class="text-base text-gray-600">ميلك شيك كريمي مع قطع بسكويت الأوريو.</p>
+                    </div>
+                </div>
+                <div class="menu-item-content flex items-center space-x-6">
+                    <img src="https://placehold.co/120x120/A36B46/FFFFFF.png?text=Lotus+Shake" class="w-24 h-24 rounded-full object-cover shadow-md" alt="ميلك شيك لوتس">
+                    <div class="flex-grow">
+                        <div class="flex justify-between items-center mb-1">
+                            <h3 class="text-2xl amiri-font font-bold text-[var(--color-dark)]">ميلك شيك لوتس</h3>
+                            <span class="text-xl font-bold price">?.?? LYD</span>
+                        </div>
+                        <p class="text-base text-gray-600">ميلك شيك بصلصة بسكويت اللوتس.</p>
+                    </div>
+                </div>
+                <div class="menu-item-content flex items-center space-x-6">
+                    <img src="https://placehold.co/120x120/A36B46/FFFFFF.png?text=Pistachio+Shake" class="w-24 h-24 rounded-full object-cover shadow-md" alt="ميلك شيك فستق">
+                    <div class="flex-grow">
+                        <div class="flex justify-between items-center mb-1">
+                            <h3 class="text-2xl amiri-font font-bold text-[var(--color-dark)]">ميلك شيك فستق</h3>
+                            <span class="text-xl font-bold price">?.?? LYD</span>
+                        </div>
+                        <p class="text-base text-gray-600">ميلك شيك بصلصة الفستق.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Juice & Frappe Section -->
+        <section id="juice-frappe-section" class="mb-16">
+            <h2 class="text-5xl amiri-font font-bold text-center mb-16 section-title text-[var(--color-dark)]">العصائر والفرابيه</h2>
+            <div class="menu-card grid grid-cols-1 md:grid-cols-2 gap-x-12 gap-y-10">
+                <div class="menu-item-content flex items-center space-x-6">
+                    <img src="https://placehold.co/120x120/A36B46/FFFFFF.png?text=Strawberry+Juice" class="w-24 h-24 rounded-full object-cover shadow-md" alt="عصير فراولة">
+                    <div class="flex-grow">
+                        <div class="flex justify-between items-center mb-1">
+                            <h3 class="text-2xl amiri-font font-bold text-[var(--color-dark)]">عصير فراولة</h3>
+                            <span class="text-xl font-bold price">6.00 LYD</span>
+                        </div>
+                        <p class="text-base text-gray-600">عصير فراولة طبيعي.</p>
+                    </div>
+                </div>
+                <div class="menu-item-content flex items-center space-x-6">
+                    <img src="https://placehold.co/120x120/A36B46/FFFFFF.png?text=Mango+Juice" class="w-24 h-24 rounded-full object-cover shadow-md" alt="عصير منجا">
+                    <div class="flex-grow">
+                        <div class="flex justify-between items-center mb-1">
+                            <h3 class="text-2xl amiri-font font-bold text-[var(--color-dark)]">عصير منجا</h3>
+                            <span class="text-xl font-bold price">?.?? LYD</span>
+                        </div>
+                        <p class="text-base text-gray-600">عصير منجا طازجة.</p>
+                    </div>
+                </div>
+                <div class="menu-item-content flex items-center space-x-6">
+                    <img src="https://placehold.co/120x120/A36B46/FFFFFF.png?text=Kiwi+Juice" class="w-24 h-24 rounded-full object-cover shadow-md" alt="عصير كيوي">
+                    <div class="flex-grow">
+                        <div class="flex justify-between items-center mb-1">
+                            <h3 class="text-2xl amiri-font font-bold text-[var(--color-dark)]">عصير كيوي</h3>
+                            <span class="text-xl font-bold price">?.?? LYD</span>
+                        </div>
+                        <p class="text-base text-gray-600">عصير كيوي طبيعي.</p>
+                    </div>
+                </div>
+                <div class="menu-item-content flex items-center space-x-6">
+                    <img src="https://placehold.co/120x120/A36B46/FFFFFF.png?text=Guava+Juice" class="w-24 h-24 rounded-full object-cover shadow-md" alt="عصير جوافة">
+                    <div class="flex-grow">
+                        <div class="flex justify-between items-center mb-1">
+                            <h3 class="text-2xl amiri-font font-bold text-[var(--color-dark)]">عصير جوافة</h3>
+                            <span class="text-xl font-bold price">?.?? LYD</span>
+                        </div>
+                        <p class="text-base text-gray-600">عصير جوافة منعش.</p>
+                    </div>
+                </div>
+                <div class="menu-item-content flex items-center space-x-6">
+                    <img src="https://placehold.co/120x120/A36B46/FFFFFF.png?text=Berry+Juice" class="w-24 h-24 rounded-full object-cover shadow-md" alt="عصير توت">
+                    <div class="flex-grow">
+                        <div class="flex justify-between items-center mb-1">
+                            <h3 class="text-2xl amiri-font font-bold text-[var(--color-dark)]">عصير توت</h3>
+                            <span class="text-xl font-bold price">?.?? LYD</span>
+                        </div>
+                        <p class="text-base text-gray-600">عصير توت طبيعي.</p>
+                    </div>
+                </div>
+                <div class="menu-item-content flex items-center space-x-6">
+                    <img src="https://placehold.co/120x120/A36B46/FFFFFF.png?text=Cocktail+Juice" class="w-24 h-24 rounded-full object-cover shadow-md" alt="عصير كوكتيل">
+                    <div class="flex-grow">
+                        <div class="flex justify-between items-center mb-1">
+                            <h3 class="text-2xl amiri-font font-bold text-[var(--color-dark)]">عصير كوكتيل</h3>
+                            <span class="text-xl font-bold price">8.00 LYD</span>
+                        </div>
+                        <p class="text-base text-gray-600">مزيج من الفواكه الاستوائية.</p>
+                    </div>
+                </div>
+                <div class="menu-item-content flex items-center space-x-6">
+                    <img src="https://placehold.co/120x120/A36B46/FFFFFF.png?text=Mojito" class="w-24 h-24 rounded-full object-cover shadow-md" alt="موهيتو">
+                    <div class="flex-grow">
+                        <div class="flex justify-between items-center mb-1">
+                            <h3 class="text-2xl amiri-font font-bold text-[var(--color-dark)]">موهيتو</h3>
+                            <span class="text-xl font-bold price">8.00 LYD</span>
+                        </div>
+                        <p class="text-base text-gray-600">مشروب موهيتو منعش بالليمون والنعناع.</p>
+                    </div>
+                </div>
+                <!-- New Frappe Items -->
+                <div class="menu-item-content flex items-center space-x-6">
+                    <img src="https://placehold.co/120x120/A36B46/FFFFFF.png?text=Banana+Frappe" class="w-24 h-24 rounded-full object-cover shadow-md" alt="فرابي موز">
+                    <div class="flex-grow">
+                        <div class="flex justify-between items-center mb-1">
+                            <h3 class="text-2xl amiri-font font-bold text-[var(--color-dark)]">فرابي موز</h3>
+                            <span class="text-xl font-bold price">?.?? LYD</span>
+                        </div>
+                        <p class="text-base text-gray-600">فرابيه كريمي بنكهة الموز.</p>
+                    </div>
+                </div>
+                <div class="menu-item-content flex items-center space-x-6">
+                    <img src="https://placehold.co/120x120/A36B46/FFFFFF.png?text=Strawberry+Frappe" class="w-24 h-24 rounded-full object-cover shadow-md" alt="فرابي فراولة">
+                    <div class="flex-grow">
+                        <div class="flex justify-between items-center mb-1">
+                            <h3 class="text-2xl amiri-font font-bold text-[var(--color-dark)]">فرابي فراولة</h3>
+                            <span class="text-xl font-bold price">?.?? LYD</span>
+                        </div>
+                        <p class="text-base text-gray-600">فرابيه منعش بنكهة الفراولة.</p>
+                    </div>
+                </div>
+                <div class="menu-item-content flex items-center space-x-6">
+                    <img src="https://placehold.co/120x120/A36B46/FFFFFF.png?text=Mango+Frappe" class="w-24 h-24 rounded-full object-cover shadow-md" alt="فرابي منجا">
+                    <div class="flex-grow">
+                        <div class="flex justify-between items-center mb-1">
+                            <h3 class="text-2xl amiri-font font-bold text-[var(--color-dark)]">فرابي منجا</h3>
+                            <span class="text-xl font-bold price">?.?? LYD</span>
+                        </div>
+                        <p class="text-base text-gray-600">فرابيه طازج بنكهة المانجو.</p>
+                    </div>
+                </div>
+                <div class="menu-item-content flex items-center space-x-6">
+                    <img src="https://placehold.co/120x120/A36B46/FFFFFF.png?text=Cocktail+Frappe" class="w-24 h-24 rounded-full object-cover shadow-md" alt="فرابي كوكتيل">
+                    <div class="flex-grow">
+                        <div class="flex justify-between items-center mb-1">
+                            <h3 class="text-2xl amiri-font font-bold text-[var(--color-dark)]">فرابي كوكتيل</h3>
+                            <span class="text-xl font-bold price">?.?? LYD</span>
+                        </div>
+                        <p class="text-base text-gray-600">مزيج من الفواكه الاستوائية بأسلوب الفرابيه.</p>
+                    </div>
+                </div>
+                <div class="menu-item-content flex items-center space-x-6">
+                    <img src="https://placehold.co/120x120/A36B46/FFFFFF.png?text=Avocado+Frappe" class="w-24 h-24 rounded-full object-cover shadow-md" alt="فرابي افوكادو">
+                    <div class="flex-grow">
+                        <div class="flex justify-between items-center mb-1">
+                            <h3 class="text-2xl amiri-font font-bold text-[var(--color-dark)]">فرابي افاكادو</h3>
+                            <span class="text-xl font-bold price">?.?? LYD</span>
+                        </div>
+                        <p class="text-base text-gray-600">فرابيه الأفوكادو الغني.</p>
+                    </div>
+                </div>
+                <div class="menu-item-content flex items-center space-x-6">
+                    <img src="https://placehold.co/120x120/A36B46/FFFFFF.png?text=Dates+Banana" class="w-24 h-24 rounded-full object-cover shadow-md" alt="تمر و موز">
+                    <div class="flex-grow">
+                        <div class="flex justify-between items-center mb-1">
+                            <h3 class="text-2xl amiri-font font-bold text-[var(--color-dark)]">تمر و موز</h3>
+                            <span class="text-xl font-bold price">?.?? LYD</span>
+                        </div>
+                        <p class="text-base text-gray-600">مزيج من التمر والموز.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Cold Drinks Section -->
+        <section id="cold-drinks-section" class="mb-16">
+            <h2 class="text-5xl amiri-font font-bold text-center mb-16 section-title text-[var(--color-dark)]">مشروبات باردة</h2>
+            <div class="menu-card grid grid-cols-1 md:grid-cols-2 gap-x-12 gap-y-10">
+                <div class="menu-item-content flex items-center space-x-6">
+                    <img src="https://placehold.co/120x120/A36B46/FFFFFF.png?text=Pepsi" class="w-24 h-24 rounded-full object-cover shadow-md" alt="بيسي">
+                    <div class="flex-grow">
+                        <div class="flex justify-between items-center mb-1">
+                            <h3 class="text-2xl amiri-font font-bold text-[var(--color-dark)]">بيسي</h3>
+                            <span class="text-xl font-bold price">2.00 LYD</span>
+                        </div>
+                        <p class="text-base text-gray-600">مشروب غازي.</p>
+                    </div>
+                </div>
+                <div class="menu-item-content flex items-center space-x-6">
+                    <img src="https://placehold.co/120x120/A36B46/FFFFFF.png?text=Ananas" class="w-24 h-24 rounded-full object-cover shadow-md" alt="شويبس اناناس">
+                    <div class="flex-grow">
+                        <div class="flex justify-between items-center mb-1">
+                            <h3 class="text-2xl amiri-font font-bold text-[var(--color-dark)]">شويبس اناناس</h3>
+                            <span class="text-xl font-bold price">?.?? LYD</span>
+                        </div>
+                        <p class="text-base text-gray-600">مشروب غازي بنكهة الأناناس.</p>
+                    </div>
+                </div>
+                <div class="menu-item-content flex items-center space-x-6">
+                    <img src="https://placehold.co/120x120/A36B46/FFFFFF.png?text=Grape+Juice" class="w-24 h-24 rounded-full object-cover shadow-md" alt="راوخ عنب">
+                    <div class="flex-grow">
+                        <div class="flex justify-between items-center mb-1">
+                            <h3 class="text-2xl amiri-font font-bold text-[var(--color-dark)]">راوخ عنب</h3>
+                            <span class="text-xl font-bold price">?.?? LYD</span>
+                        </div>
+                        <p class="text-base text-gray-600">عصير عنب.</p>
+                    </div>
+                </div>
+                <div class="menu-item-content flex items-center space-x-6">
+                    <img src="https://placehold.co/120x120/A36B46/FFFFFF.png?text=Naseem" class="w-24 h-24 rounded-full object-cover shadow-md" alt="شراب النسيم">
+                    <div class="flex-grow">
+                        <div class="flex justify-between items-center mb-1">
+                            <h3 class="text-2xl amiri-font font-bold text-[var(--color-dark)]">شراب النسيم</h3>
+                            <span class="text-xl font-bold price">?.?? LYD</span>
+                        </div>
+                        <p class="text-base text-gray-600">مشروب منعش.</p>
+                    </div>
+                </div>
+                <div class="menu-item-content flex items-center space-x-6">
+                    <img src="https://placehold.co/120x120/A36B46/FFFFFF.png?text=Soda" class="w-24 h-24 rounded-full object-cover shadow-md" alt="بيتر صودا">
+                    <div class="flex-grow">
+                        <div class="flex justify-between items-center mb-1">
+                            <h3 class="text-2xl amiri-font font-bold text-[var(--color-dark)]">بيتر صودا</h3>
+                            <span class="text-xl font-bold price">?.?? LYD</span>
+                        </div>
+                        <p class="text-base text-gray-600">صودا مرّة.</p>
+                    </div>
+                </div>
+                <div class="menu-item-content flex items-center space-x-6">
+                    <img src="https://placehold.co/120x120/A36B46/FFFFFF.png?text=Green+Cola" class="w-24 h-24 rounded-full object-cover shadow-md" alt="قرين كولا">
+                    <div class="flex-grow">
+                        <div class="flex justify-between items-center mb-1">
+                            <h3 class="text-2xl amiri-font font-bold text-[var(--color-dark)]">قرين كولا</h3>
+                            <span class="text-xl font-bold price">?.?? LYD</span>
+                        </div>
+                        <p class="text-base text-gray-600">كولا خضراء طبيعية.</p>
+                    </div>
+                </div>
+                <div class="menu-item-content flex items-center space-x-6">
+                    <img src="https://placehold.co/120x120/A36B46/FFFFFF.png?text=Best+Juice" class="w-24 h-24 rounded-full object-cover shadow-md" alt="عصير بيست">
+                    <div class="flex-grow">
+                        <div class="flex justify-between items-center mb-1">
+                            <h3 class="text-2xl amiri-font font-bold text-[var(--color-dark)]">عصير بيست</h3>
+                            <span class="text-xl font-bold price">?.?? LYD</span>
+                        </div>
+                        <p class="text-base text-gray-600">عصير بيست.</p>
+                    </div>
+                </div>
+                <div class="menu-item-content flex items-center space-x-6">
+                    <img src="https://placehold.co/120x120/A36B46/FFFFFF.png?text=XR" class="w-24 h-24 rounded-full object-cover shadow-md" alt="اكس ار">
+                    <div class="flex-grow">
+                        <div class="flex justify-between items-center mb-1">
+                            <h3 class="text-2xl amiri-font font-bold text-[var(--color-dark)]">اكس ار</h3>
+                            <span class="text-xl font-bold price">?.?? LYD</span>
+                        </div>
+                        <p class="text-base text-gray-600">مشروب طاقة.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Water Section -->
+        <section id="water-section" class="mb-16">
+            <h2 class="text-5xl amiri-font font-bold text-center mb-16 section-title text-[var(--color-dark)]">المياه</h2>
+            <div class="menu-card grid grid-cols-1 md:grid-cols-2 gap-x-12 gap-y-10">
+                <div class="menu-item-content flex items-center space-x-6">
+                    <img src="https://placehold.co/120x120/A36B46/FFFFFF.png?text=Tigris+Water" class="w-24 h-24 rounded-full object-cover shadow-md" alt="مياه دجلة">
+                    <div class="flex-grow">
+                        <div class="flex justify-between items-center mb-1">
+                            <h3 class="text-2xl amiri-font font-bold text-[var(--color-dark)]">مياه دجلة</h3>
+                            <span class="text-xl font-bold price">?.?? LYD</span>
+                        </div>
+                        <p class="text-base text-gray-600">مياه دجلة معدنية.</p>
+                    </div>
+                </div>
+                <div class="menu-item-content flex items-center space-x-6">
+                    <img src="https://placehold.co/120x120/A36B46/FFFFFF.png?text=Ono+Water" class="w-24 h-24 rounded-full object-cover shadow-md" alt="مياه اونو">
+                    <div class="flex-grow">
+                        <div class="flex justify-between items-center mb-1">
+                            <h3 class="text-2xl amiri-font font-bold text-[var(--color-dark)]">مياه اونو</h3>
+                            <span class="text-xl font-bold price">?.?? LYD</span>
+                        </div>
+                        <p class="text-base text-gray-600">مياه اونو معدنية.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Chocolates Section -->
+        <section id="chocolates-section" class="mb-16">
+            <h2 class="text-5xl amiri-font font-bold text-center mb-16 section-title text-[var(--color-dark)]">الشوكولاتة</h2>
+            <div class="menu-card grid grid-cols-1 md:grid-cols-2 gap-x-12 gap-y-10">
+                <div class="menu-item-content flex items-center space-x-6">
+                    <img src="https://placehold.co/120x120/A36B46/FFFFFF.png?text=Snickers" class="w-24 h-24 rounded-full object-cover shadow-md" alt="سنيكرز">
+                    <div class="flex-grow">
+                        <div class="flex justify-between items-center mb-1">
+                            <h3 class="text-2xl amiri-font font-bold text-[var(--color-dark)]">سنيكرز</h3>
+                            <span class="text-xl font-bold price">?.?? LYD</span>
+                        </div>
+                        <p class="text-base text-gray-600">لوح شوكولاتة سنيكرز.</p>
+                    </div>
+                </div>
+                <div class="menu-item-content flex items-center space-x-6">
+                    <img src="https://placehold.co/120x120/A36B46/FFFFFF.png?text=Kinder+Bueno" class="w-24 h-24 rounded-full object-cover shadow-md" alt="كندر بوينو">
+                    <div class="flex-grow">
+                        <div class="flex justify-between items-center mb-1">
+                            <h3 class="text-2xl amiri-font font-bold text-[var(--color-dark)]">كندر بوينو</h3>
+                            <span class="text-xl font-bold price">?.?? LYD</span>
+                        </div>
+                        <p class="text-base text-gray-600">لوح شوكولاتة كندر بوينو.</p>
+                    </div>
+                </div>
+                <div class="menu-item-content flex items-center space-x-6">
+                    <img src="https://placehold.co/120x120/A36B46/FFFFFF.png?text=Twix" class="w-24 h-24 rounded-full object-cover shadow-md" alt="تويكس">
+                    <div class="flex-grow">
+                        <div class="flex justify-between items-center mb-1">
+                            <h3 class="text-2xl amiri-font font-bold text-[var(--color-dark)]">تويكس</h3>
+                            <span class="text-xl font-bold price">?.?? LYD</span>
+                        </div>
+                        <p class="text-base text-gray-600">لوح شوكولاتة تويكس.</p>
+                    </div>
+                </div>
+                <div class="menu-item-content flex items-center space-x-6">
+                    <img src="https://placehold.co/120x120/A36B46/FFFFFF.png?text=Bounty" class="w-24 h-24 rounded-full object-cover shadow-md" alt="باونتي">
+                    <div class="flex-grow">
+                        <div class="flex justify-between items-center mb-1">
+                            <h3 class="text-2xl amiri-font font-bold text-[var(--color-dark)]">باونتي</h3>
+                            <span class="text-xl font-bold price">?.?? LYD</span>
+                        </div>
+                        <p class="text-base text-gray-600">لوح شوكولاتة باونتي.</p>
+                    </div>
+                </div>
+                <div class="menu-item-content flex items-center space-x-6">
+                    <img src="https://placehold.co/120x120/A36B46/FFFFFF.png?text=Mars" class="w-24 h-24 rounded-full object-cover shadow-md" alt="مارس">
+                    <div class="flex-grow">
+                        <div class="flex justify-between items-center mb-1">
+                            <h3 class="text-2xl amiri-font font-bold text-[var(--color-dark)]">مارس</h3>
+                            <span class="text-xl font-bold price">?.?? LYD</span>
+                        </div>
+                        <p class="text-base text-gray-600">لوح شوكولاتة مارس.</p>
+                    </div>
+                </div>
+                <div class="menu-item-content flex items-center space-x-6">
+                    <img src="https://placehold.co/120x120/A36B46/FFFFFF.png?text=Milka" class="w-24 h-24 rounded-full object-cover shadow-md" alt="ميلكا">
+                    <div class="flex-grow">
+                        <div class="flex justify-between items-center mb-1">
+                            <h3 class="text-2xl amiri-font font-bold text-[var(--color-dark)]">ميلكا</h3>
+                            <span class="text-xl font-bold price">?.?? LYD</span>
+                        </div>
+                        <p class="text-base text-gray-600">شوكولاتة ميلكا.</p>
+                    </div>
+                </div>
+                <div class="menu-item-content flex items-center space-x-6">
+                    <img src="https://placehold.co/120x120/A36B46/FFFFFF.png?text=Maltesers" class="w-24 h-24 rounded-full object-cover shadow-md" alt="مالتيزر">
+                    <div class="flex-grow">
+                        <div class="flex justify-between items-center mb-1">
+                            <h3 class="text-2xl amiri-font font-bold text-[var(--color-dark)]">مالتيزر</h3>
+                            <span class="text-xl font-bold price">?.?? LYD</span>
+                        </div>
+                        <p class="text-base text-gray-600">كرات شوكولاتة مالتيزر.</p>
+                    </div>
+                </div>
+                <div class="menu-item-content flex items-center space-x-6">
+                    <img src="https://placehold.co/120x120/A36B46/FFFFFF.png?text=M&M" class="w-24 h-24 rounded-full object-cover shadow-md" alt="m&m">
+                    <div class="flex-grow">
+                        <div class="flex justify-between items-center mb-1">
+                            <h3 class="text-2xl amiri-font font-bold text-[var(--color-dark)]">m&m</h3>
+                            <span class="text-xl font-bold price">?.?? LYD</span>
+                        </div>
+                        <p class="text-base text-gray-600">شوكولاتة m&m.</p>
+                    </div>
+                </div>
+                <div class="menu-item-content flex items-center space-x-6">
+                    <img src="https://placehold.co/120x120/A36B46/FFFFFF.png?text=Gardena" class="w-24 h-24 rounded-full object-cover shadow-md" alt="شكلاطة جردينة">
+                    <div class="flex-grow">
+                        <div class="flex justify-between items-center mb-1">
+                            <h3 class="text-2xl amiri-font font-bold text-[var(--color-dark)]">شكلاطة جردينة</h3>
+                            <span class="text-xl font-bold price">?.?? LYD</span>
+                        </div>
+                        <p class="text-base text-gray-600">شوكولاتة جردينة.</p>
+                    </div>
+                </div>
+                <div class="menu-item-content flex items-center space-x-6">
+                    <img src="https://placehold.co/120x120/A36B46/FFFFFF.png?text=Kitkat" class="w-24 h-24 rounded-full object-cover shadow-md" alt="كيت كات">
+                    <div class="flex-grow">
+                        <div class="flex justify-between items-center mb-1">
+                            <h3 class="text-2xl amiri-font font-bold text-[var(--color-dark)]">كيت كات</h3>
+                            <span class="text-xl font-bold price">?.?? LYD</span>
+                        </div>
+                        <p class="text-base text-gray-600">لوح شوكولاتة كيت كات.</p>
+                    </div>
+                </div>
+                <div class="menu-item-content flex items-center space-x-6">
+                    <img src="https://placehold.co/120x120/A36B46/FFFFFF.png?text=Dopla" class="w-24 h-24 rounded-full object-cover shadow-md" alt="دوبلا">
+                    <div class="flex-grow">
+                        <div class="flex justify-between items-center mb-1">
+                            <h3 class="text-2xl amiri-font font-bold text-[var(--color-dark)]">دوبلا</h3>
+                            <span class="text-xl font-bold price">?.?? LYD</span>
+                        </div>
+                        <p class="text-base text-gray-600">شوكولاتة دوبلا.</p>
+                    </div>
+                </div>
+                <div class="menu-item-content flex items-center space-x-6">
+                    <img src="https://placehold.co/120x120/A36B46/FFFFFF.png?text=File" class="w-24 h-24 rounded-full object-cover shadow-md" alt="شكلاطة فيل">
+                    <div class="flex-grow">
+                        <div class="flex justify-between items-center mb-1">
+                            <h3 class="text-2xl amiri-font font-bold text-[var(--color-dark)]">شكلاطة فيل</h3>
+                            <span class="text-xl font-bold price">?.?? LYD</span>
+                        </div>
+                        <p class="text-base text-gray-600">شوكولاتة على شكل فيل.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Biscuits Section -->
+        <section id="biscuits-section" class="mb-16">
+            <h2 class="text-5xl amiri-font font-bold text-center mb-16 section-title text-[var(--color-dark)]">البسكويت</h2>
+            <div class="menu-card grid grid-cols-1 md:grid-cols-2 gap-x-12 gap-y-10">
+                <div class="menu-item-content flex items-center space-x-6">
+                    <img src="https://placehold.co/120x120/A36B46/FFFFFF.png?text=Moto" class="w-24 h-24 rounded-full object-cover shadow-md" alt="موتو">
+                    <div class="flex-grow">
+                        <div class="flex justify-between items-center mb-1">
+                            <h3 class="text-2xl amiri-font font-bold text-[var(--color-dark)]">موتو</h3>
+                            <span class="text-xl font-bold price">?.?? LYD</span>
+                        </div>
+                        <p class="text-base text-gray-600">بسكويت موتو.</p>
+                    </div>
+                </div>
+                <div class="menu-item-content flex items-center space-x-6">
+                    <img src="https://placehold.co/120x120/A36B46/FFFFFF.png?text=Balconi" class="w-24 h-24 rounded-full object-cover shadow-md" alt="بالكوني">
+                    <div class="flex-grow">
+                        <div class="flex justify-between items-center mb-1">
+                            <h3 class="text-2xl amiri-font font-bold text-[var(--color-dark)]">بالكوني</h3>
+                            <span class="text-xl font-bold price">?.?? LYD</span>
+                        </div>
+                        <p class="text-base text-gray-600">كعك بالكوني.</p>
+                    </div>
+                </div>
+                <div class="menu-item-content flex items-center space-x-6">
+                    <img src="https://placehold.co/120x120/A36B46/FFFFFF.png?text=Monalisa" class="w-24 h-24 rounded-full object-cover shadow-md" alt="موناليزا">
+                    <div class="flex-grow">
+                        <div class="flex justify-between items-center mb-1">
+                            <h3 class="text-2xl amiri-font font-bold text-[var(--color-dark)]">موناليزا</h3>
+                            <span class="text-xl font-bold price">?.?? LYD</span>
+                        </div>
+                        <p class="text-base text-gray-600">بسكويت موناليزا.</p>
+                    </div>
+                </div>
+                <div class="menu-item-content flex items-center space-x-6">
+                    <img src="https://placehold.co/120x120/A36B46/FFFFFF.png?text=Pick-Up" class="w-24 h-24 rounded-full object-cover shadow-md" alt="بيك اوب">
+                    <div class="flex-grow">
+                        <div class="flex justify-between items-center mb-1">
+                            <h3 class="text-2xl amiri-font font-bold text-[var(--color-dark)]">بيك اوب</h3>
+                            <span class="text-xl font-bold price">?.?? LYD</span>
+                        </div>
+                        <p class="text-base text-gray-600">بسكويت بيك أب.</p>
+                    </div>
+                </div>
+                <div class="menu-item-content flex items-center space-x-6">
+                    <img src="https://placehold.co/120x120/A36B46/FFFFFF.png?text=Look+Me" class="w-24 h-24 rounded-full object-cover shadow-md" alt="لوك مي">
+                    <div class="flex-grow">
+                        <div class="flex justify-between items-center mb-1">
+                            <h3 class="text-2xl amiri-font font-bold text-[var(--color-dark)]">لوك مي</h3>
+                            <span class="text-xl font-bold price">?.?? LYD</span>
+                        </div>
+                        <p class="text-base text-gray-600">بسكويت لوك مي.</p>
+                    </div>
+                </div>
+                <div class="menu-item-content flex items-center space-x-6">
+                    <img src="https://placehold.co/120x120/A36B46/FFFFFF.png?text=Coffee+Joy" class="w-24 h-24 rounded-full object-cover shadow-md" alt="كوفي جوي">
+                    <div class="flex-grow">
+                        <div class="flex justify-between items-center mb-1">
+                            <h3 class="text-2xl amiri-font font-bold text-[var(--color-dark)]">كوفي جوي</h3>
+                            <span class="text-xl font-bold price">?.?? LYD</span>
+                        </div>
+                        <p class="text-base text-gray-600">بسكويت قهوة.</p>
+                    </div>
+                </div>
+                <div class="menu-item-content flex items-center space-x-6">
+                    <img src="https://placehold.co/120x120/A36B46/FFFFFF.png?text=Lobo" class="w-24 h-24 rounded-full object-cover shadow-md" alt="لوبو">
+                    <div class="flex-grow">
+                        <div class="flex justify-between items-center mb-1">
+                            <h3 class="text-2xl amiri-font font-bold text-[var(--color-dark)]">لوبو</h3>
+                            <span class="text-xl font-bold price">?.?? LYD</span>
+                        </div>
+                        <p class="text-base text-gray-600">بسكويت لوبو.</p>
+                    </div>
+                </div>
+                <div class="menu-item-content flex items-center space-x-6">
+                    <img src="https://placehold.co/120x120/A36B46/FFFFFF.png?text=Bascoto" class="w-24 h-24 rounded-full object-cover shadow-md" alt="باسكوتو">
+                    <div class="flex-grow">
+                        <div class="flex justify-between items-center mb-1">
+                            <h3 class="text-2xl amiri-font font-bold text-[var(--color-dark)]">باسكوتو</h3>
+                            <span class="text-xl font-bold price">?.?? LYD</span>
+                        </div>
+                        <p class="text-base text-gray-600">بسكويت باسكوتو.</p>
+                    </div>
+                </div>
+                <div class="menu-item-content flex items-center space-x-6">
+                    <img src="https://placehold.co/120x120/A36B46/FFFFFF.png?text=Digestive" class="w-24 h-24 rounded-full object-cover shadow-md" alt="دايجستف">
+                    <div class="flex-grow">
+                        <div class="flex justify-between items-center mb-1">
+                            <h3 class="text-2xl amiri-font font-bold text-[var(--color-dark)]">دايجستف</h3>
+                            <span class="text-xl font-bold price">?.?? LYD</span>
+                        </div>
+                        <p class="text-base text-gray-600">بسكويت دايجستف.</p>
+                    </div>
+                </div>
+                <div class="menu-item-content flex items-center space-x-6">
+                    <img src="https://placehold.co/120x120/A36B46/FFFFFF.png?text=Donut" class="w-24 h-24 rounded-full object-cover shadow-md" alt="دونات">
+                    <div class="flex-grow">
+                        <div class="flex justify-between items-center mb-1">
+                            <h3 class="text-2xl amiri-font font-bold text-[var(--color-dark)]">دونات</h3>
+                            <span class="text-xl font-bold price">?.?? LYD</span>
+                        </div>
+                        <p class="text-base text-gray-600">دونات حلو.</p>
+                    </div>
+                </div>
+                <div class="menu-item-content flex items-center space-x-6">
+                    <img src="https://placehold.co/120x120/A36B46/FFFFFF.png?text=Star" class="w-24 h-24 rounded-full object-cover shadow-md" alt="نجمة">
+                    <div class="flex-grow">
+                        <div class="flex justify-between items-center mb-1">
+                            <h3 class="text-2xl amiri-font font-bold text-[var(--color-dark)]">نجمة</h3>
+                            <span class="text-xl font-bold price">?.?? LYD</span>
+                        </div>
+                        <p class="text-base text-gray-600">بسكويت نجمة.</p>
+                    </div>
+                </div>
+                <div class="menu-item-content flex items-center space-x-6">
+                    <img src="https://placehold.co/120x120/A36B46/FFFFFF.png?text=Oreo" class="w-24 h-24 rounded-full object-cover shadow-md" alt="اوريو">
+                    <div class="flex-grow">
+                        <div class="flex justify-between items-center mb-1">
+                            <h3 class="text-2xl amiri-font font-bold text-[var(--color-dark)]">اوريو</h3>
+                            <span class="text-xl font-bold price">?.?? LYD</span>
+                        </div>
+                        <p class="text-base text-gray-600">بسكويت اوريو.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+</body>
+</html>
